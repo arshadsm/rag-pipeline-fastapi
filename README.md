@@ -83,7 +83,7 @@ Structured Response + Sources + Latency Metrics
 
 ```bash
 # Clone repo
-git clone https://github.com/arshadshaikk/rag-pipeline-fastapi
+git clone https://github.com/arshadsm/rag-pipeline-fastapi
 cd rag-pipeline-fastapi
 
 # Install dependencies
